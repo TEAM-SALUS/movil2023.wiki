@@ -1,4 +1,9 @@
-Análisis y Diseño del Proyecto de software a llevarse a cabo.
+# Análisis y Diseño del Proyecto de software a llevarse a cabo.
+
+## Perspectiva del producto (Reconocimiento)
+Se documento como si tuvimos una entrevista informal con el Stakeholder y se hizo un reconocimiento pensando en una posible entrevista que no fue.
+
+* https://docs.google.com/document/d/1kxtPJbJxNqlHt5SiwBqM_h7ON_Cd2WzevmIIpw1oOW4/edit?usp=sharing
 
 # ieee-830
 
