@@ -1,7 +1,7 @@
 # Análisis y Diseño del Proyecto de software a llevarse a cabo.
 
 ## Perspectiva del producto (Reconocimiento)
-Se documento como si tuvimos una entrevista informal con el Stakeholder y se hizo un reconocimiento pensando en una posible entrevista que no fue.
+Se documento como si tuvimos una entrevista informal con el Stakeholder y se hizo un reconocimiento pensando en una posible entrevista informal que no fue donde luego se anoto lo que recordamos de la misma.
 
 * https://docs.google.com/document/d/1kxtPJbJxNqlHt5SiwBqM_h7ON_Cd2WzevmIIpw1oOW4/edit?usp=sharing
 
