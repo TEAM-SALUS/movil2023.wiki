@@ -38,6 +38,7 @@ Dispone de las funcionalidades de gestión del sistema, añadiendo, listando o q
 USUARIO SECRETARIA
 En este trabajo el Usuario Secretaria (US)  será el encargado de monitorear con los datos personales del mismo, creándose así un usuario para que luego pueda ingresar al sistema. Una vez registrado , deberá configurarlo, si lo desea podrá realizar la gestión o administración de turnos y/o configuración general del sistema, si el usuario Medico (UM) la autorizo.
 Hay que tener en cuenta que los usuarios secretaria solamente podrán ser autorizados por UM.
+
 ![image](https://github.com/melita-7/SALUS-aplic.movilesISPC-2023-c2/assets/106833817/687be21e-2626-41ba-b892-a346dd17007f)
 
 
