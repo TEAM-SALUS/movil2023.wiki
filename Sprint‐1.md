@@ -21,7 +21,7 @@ Para una mejor organización, los casos de uso se estructuraron en paquetes, de 
 USUARIO MÉDICO
 En este trabajo el Usuario Médico (UM)  será el encargado de monitorear con los datos personales del mismo, creándose así un usuario para que luego pueda ingresar al sistema. Una vez registrado el paciente, deberá configurarlo, si lo desea podrá notificar modificar la configuración general del sistema, agregando o eliminando turnos.
 Hay que tener en cuenta que los usuarios médicos solamente podrán ser creados por un administrador, que les asignará un nombre de usuario y contraseña.
-![image](https://github.com/melita-7/SALUS-aplic.movilesISPC-2023-c2/assets/106833817/82f11a2a-58e7-457c-b5a2-c5524c5b25b7)
+![image](https://github.com/melita-7/SALUS-aplic.movilesISPC-2023-c2/assets/106833817/0d5f789d-99dc-4ecc-8020-449bd794388d)
 
 USUARIO PACIENTE
 En el caso del paciente, éste podrá ingresar al sistema luego de  crear una cuenta de usuario. Una vez que ha accedido puede visualizar su información personal,  si lo desea realizar cambios .
