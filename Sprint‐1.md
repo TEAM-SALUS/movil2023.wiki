@@ -41,4 +41,8 @@ Hay que tener en cuenta que los usuarios secretaria solamente podrán ser autori
 
 ![image](https://github.com/melita-7/SALUS-aplic.movilesISPC-2023-c2/assets/106833817/687be21e-2626-41ba-b892-a346dd17007f)
 
+* #TK19 Modelo relacional para documentar las tablas en la DB. JEOrellano https://drive.google.com/file/d/10n5hlUZPeInSc9wtpqLVYNno9a2AD2Rb/view?usp=sharing
+
+![Modelo Relacional SALUS+](https://github.com/melita-7/SALUS-aplic.movilesISPC-2023-c2/assets/95329694/840b8c8a-f464-4ad9-9a5f-d45d25eb424b)
+
 
