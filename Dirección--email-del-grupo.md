@@ -1,4 +1,4 @@
-mail: bnc1423@gmail.com
+bnc1423@gmail.com
 
 [mobilelegendsbang2020bang@gmail.com](mailto:mobilelegendsbang2020bang@gmail.com)
 
