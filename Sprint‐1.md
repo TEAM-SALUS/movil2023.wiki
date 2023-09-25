@@ -47,7 +47,7 @@ Hay que tener en cuenta que los usuarios secretaria solamente podrán ser autori
 
 
 # Script SQL de la Base de Datos **SALUS+**
-## Sprint 1
+
 
 [BD-Salus+.txt](https://github.com/melita-7/SALUS-aplic.movilesISPC-2023-c2/files/12715464/BD-Salus%2B.txt)
 
