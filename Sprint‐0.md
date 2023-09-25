@@ -54,3 +54,5 @@ Aca se puede uno loguear o registrar. Si se mesta logueado se ve el tipo de susc
 
 Podriamos ver de hacer una conexión de la aplicacion con la fecha del dispositivo cosa que mande avisos el dia anterior del turno.
 
+
+[ProyectoDocumento](https://docs.google.com/document/d/12Vs0UJwD2k2x8gkTNYq_A--Z9bgwhcfYcU27jWT-3lY/edit#heading=h.m3injvi6zzhs)
