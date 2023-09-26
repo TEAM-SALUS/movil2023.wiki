@@ -46,7 +46,7 @@ Hay que tener en cuenta que los usuarios secretaria solamente podrán ser autori
 ![Modelo Relacional SALUS+](https://github.com/melita-7/SALUS-aplic.movilesISPC-2023-c2/assets/95329694/840b8c8a-f464-4ad9-9a5f-d45d25eb424b)
 
 
-# Script SQL de la Base de Datos **SALUS+**
+# Script SQL de la Base de Datos: **SALUS+**
 
 
 [BD-Salus+.txt](https://github.com/melita-7/SALUS-aplic.movilesISPC-2023-c2/files/12715464/BD-Salus%2B.txt)
