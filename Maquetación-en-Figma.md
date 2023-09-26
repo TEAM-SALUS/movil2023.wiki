@@ -1,1 +1,0 @@
-https://www.figma.com/community/file/1288630237371537586/salus?fuid=1283592007997412347
