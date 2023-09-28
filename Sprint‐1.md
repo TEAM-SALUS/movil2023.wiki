@@ -59,3 +59,9 @@ Hay que tener en cuenta que los usuarios secretaria solamente podrán ser autori
 
 [Maquetación](https://www.figma.com/community/file/1288630237371537586)
 
+
+## DAILY MEETING:
+El día 27/09/23 se realizó una reunión con los miembros del grupo para observar los avances del proyecto y la repartición de tareas para una mejor organización al momento de trabajar.
+
+![Screenshot_20230927_233429_Discord](https://github.com/melita-7/SALUS-aplic.movilesISPC-2023-c2/assets/107162868/54663ec7-b57b-425c-a45e-c7c25ac74d1b)
+
