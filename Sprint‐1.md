@@ -54,7 +54,7 @@ Hay que tener en cuenta que los usuarios secretaria solamente podrán ser autori
 
 [BD-Salus+.txt](https://github.com/melita-7/SALUS-aplic.movilesISPC-2023-c2/files/12715464/BD-Salus%2B.txt)
 
-![Maquetación en Figma SALUS+]
+# Maquetación en Figma SALUS+
 
 
 [Maquetación](https://www.figma.com/community/file/1288630237371537586)
