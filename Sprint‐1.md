@@ -1,3 +1,6 @@
+#34 Diagrama de Clases 
+* IVAN DIDIER MEIER
+![image](https://github.com/melita-7/SALUS-aplic.movilesISPC-2023-c2/assets/104035848/9c01a057-4711-4750-968f-360f892b31e7)
 
 # Tareas #TK SPRINT 1 06/09/2023 - 29/09/2023
 * IAN VÁZQUEZ - #TK20 Creo Diagrama Entidad-Relación 
