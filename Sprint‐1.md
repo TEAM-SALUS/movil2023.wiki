@@ -80,3 +80,5 @@ https://youtu.be/sszFul0Iaxo
 3. Exportar y subir versión a GitHub en lo que solucionamos lo de SDK
 https://youtu.be/_yqlBFbBgH4
 
+# VIDEO - NAVEGABILIDAD
+* https://drive.google.com/file/d/19hFhUzcVtTkA4l3ZOwkXHHg0q1X0d2in/view?usp=sharing
