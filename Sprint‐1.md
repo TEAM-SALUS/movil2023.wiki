@@ -85,7 +85,9 @@ https://youtu.be/_yqlBFbBgH4
 * https://drive.google.com/file/d/19hFhUzcVtTkA4l3ZOwkXHHg0q1X0d2in/view?usp=sharing
 
 # Retrospectiva de Sprint 09/10/2023
-* revisión de devolución de catedra sobre el DER y equilibro correcion con Modelo relacional
+![image](https://github.com/melita-7/SALUS-aplic.movilesISPC-2023-c2/assets/95329694/0fccba67-8984-432d-bfba-a4c998069c61)
+
+* revisión de devolución de catedra sobre el DER y equilibro corrección con Modelo relacional
 1. DER https://drive.google.com/file/d/1Yf3tGmtaZ3enE4xXPZ2tt9gEw7mK3vEj/view?usp=sharing
 ![image](https://github.com/melita-7/SALUS-aplic.movilesISPC-2023-c2/assets/95329694/feb51776-7ac8-4ad0-8e43-a977ed007ad3)
 2. Modelo Relacional https://drive.google.com/file/d/10n5hlUZPeInSc9wtpqLVYNno9a2AD2Rb/view?usp=sharing
