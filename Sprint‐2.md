@@ -1,3 +1,31 @@
-# Sprint Planning:
-## En el día de la fecha 03/10/23 como primera reunión del equipo, se trataron los temas de Que engloba el Sprint-2.
-![2023-10-03 (4)](https://github.com/melita-7/SALUS-aplic.movilesISPC-2023-c2/assets/107162868/7555d003-960f-4f97-ac7e-1f31f8d33cbe)
+# DAILY 1 - 11/10/2023
+En esta daily se asignaron algunas tareas pendientes y las que faltaron asignar en el sprint planning.
+
+* LANDING PAGE
+* SIGN UP 
+* LOGIN
+* HOME
+* PROFESIONALES
+* PROFESIONAL
+* SERVICIOS
+* SERVICIO
+* TURNERO
+
+* TURNOS
+* CONFIRMAR RESERVA 
+* RESERVA CONFIRMADA 
+
+----------------------------------------------------------
+
+* * SERVICIOS: navegabilidad a servicio
+* * SERVICIO: navegabilidad turnero
+* * TURNERO: navegabilidad a confirmar turno
+* * CONFIRMAR TURNO: navegabilidad a turno confirmado
+* * TURNO CONFIRMADO: navegabilidad a home
+
+
+
+
+![image](https://github.com/melita-7/SALUS-aplic.movilesISPC-2023-c2/assets/93283777/3fa17cac-e114-448b-9ae3-238f1a11f924)
+
+Se deja link Figma  https://www.figma.com/file/EtFfNP1Q68CSLixRtRCJis/Salus-%2B?type=design&node-id=0-1&mode=design&t=Y95qfSmodeulmfae-0
