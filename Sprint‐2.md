@@ -17,6 +17,7 @@ En esta daily se asignaron algunas tareas pendientes y las que faltaron asignar 
 * SERVICIO
 * TURNERO
 
+**Faltan**
 * TURNOS
 * CONFIRMAR RESERVA 
 * RESERVA CONFIRMADA 
