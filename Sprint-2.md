@@ -27,3 +27,4 @@ TURNO CONFIRMADO: navegabilidad a home
 
 ![image](https://github.com/melita-7/SALUS-aplic.movilesISPC-2023-c2/assets/93283777/3fa17cac-e114-448b-9ae3-238f1a11f924)
 
+Se deja link Figma editable https://www.figma.com/file/EtFfNP1Q68CSLixRtRCJis/Salus-%2B?type=design&node-id=0-1&mode=design&t=Y95qfSmodeulmfae-0
