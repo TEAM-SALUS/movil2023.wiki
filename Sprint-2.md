@@ -25,4 +25,5 @@ TURNO CONFIRMADO: navegabilidad a home
 
 
 
-![image](https://github.com/melita-7/SALUS-aplic.movilesISPC-2023-c2/assets/93283777/7b75839c-bf23-4adc-98d9-1a735659134b)
+![image](https://github.com/melita-7/SALUS-aplic.movilesISPC-2023-c2/assets/93283777/3fa17cac-e114-448b-9ae3-238f1a11f924)
+
