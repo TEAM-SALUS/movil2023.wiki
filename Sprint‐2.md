@@ -1,3 +1,9 @@
+### En el día de la fecha 03/10/23 como primera reunión del equipo, se trataron los temas de que engloba el Sprint-2.
+
+![image](https://github.com/melita-7/SALUS-aplic.movilesISPC-2023-c2/assets/93283777/e993eb3b-b3a9-467c-8966-b40a00bd2a68)
+
+------------------------------------------------------------------------------------------------------------------------------------
+
 # DAILY 1 - 11/10/2023
 En esta daily se asignaron algunas tareas pendientes y las que faltaron asignar en el sprint planning.
 
