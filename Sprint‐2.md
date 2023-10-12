@@ -16,11 +16,11 @@ En esta daily se asignaron algunas tareas pendientes y las que faltaron asignar 
 * RESERVA CONFIRMADA 
 
 
-SERVICIOS: navegabilidad a servicio
-SERVICIO: navegabilidad turnero
-TURNERO: navegabilidad a confirmar turno
-CONFIRMAR TURNO: navegabilidad a turno confirmado
-TURNO CONFIRMADO: navegabilidad a home
+* SERVICIOS: navegabilidad a servicio
+* SERVICIO: navegabilidad turnero
+* TURNERO: navegabilidad a confirmar turno
+* CONFIRMAR TURNO: navegabilidad a turno confirmado
+* TURNO CONFIRMADO: navegabilidad a home
 
 
 
