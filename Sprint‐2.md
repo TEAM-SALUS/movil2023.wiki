@@ -11,9 +11,9 @@ En esta daily se asignaron algunas tareas pendientes y las que faltaron asignar 
 * SERVICIO
 * TURNERO
 
-* TURNOS
-* CONFIRMAR RESERVA 
-* RESERVA CONFIRMADA 
+_* TURNOS_
+_* CONFIRMAR RESERVA _
+_* RESERVA CONFIRMADA _
 
 
 * * SERVICIOS: navegabilidad a servicio
