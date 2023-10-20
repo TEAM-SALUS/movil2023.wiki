@@ -7,7 +7,7 @@
 ![image](https://github.com/melita-7/SALUS-aplic.movilesISPC-2023-c2/assets/93283777/5f07c998-bbb6-45f2-ab2c-3a9db722d505)
 
 * #TK18 Crear DER JEOrellano https://drive.google.com/file/d/1Yf3tGmtaZ3enE4xXPZ2tt9gEw7mK3vEj/view?usp=sharing
-![image](https://github.com/melita-7/SALUS-aplic.movilesISPC-2023-c2/assets/95329694/484ac9ca-6532-49de-9151-360087a0f698)
+![image](https://github.com/melita-7/SALUS-aplic.movilesISPC-2023-c2/assets/95329694/0b5eb6c8-a75e-42f9-ab86-02e020f8dc62)
 
 #40 Casos de Uso 
 
@@ -89,7 +89,7 @@ https://youtu.be/_yqlBFbBgH4
 
 * revisión de devolución de catedra sobre el DER y equilibro corrección con Modelo relacional
 1. DER https://drive.google.com/file/d/1Yf3tGmtaZ3enE4xXPZ2tt9gEw7mK3vEj/view?usp=sharing
-![image](https://github.com/melita-7/SALUS-aplic.movilesISPC-2023-c2/assets/95329694/feb51776-7ac8-4ad0-8e43-a977ed007ad3)
+![image](https://github.com/melita-7/SALUS-aplic.movilesISPC-2023-c2/assets/95329694/a0eb02d8-3866-499d-979d-803ed46f7f69)
 2. Modelo Relacional https://drive.google.com/file/d/10n5hlUZPeInSc9wtpqLVYNno9a2AD2Rb/view?usp=sharing
-![image](https://github.com/melita-7/SALUS-aplic.movilesISPC-2023-c2/assets/95329694/a1c222ac-21d4-41fd-b8e1-ef0e5acdd28b)
+![image](https://github.com/melita-7/SALUS-aplic.movilesISPC-2023-c2/assets/95329694/ebcf0861-09a9-4cfb-a844-7558852d0025)
 
