@@ -44,6 +44,9 @@ Se deja link Figma  https://www.figma.com/file/EtFfNP1Q68CSLixRtRCJis/Salus-%2B?
 ### Con el equipo se decidio aplicar el modelo en capas para el CRUD.
 ![20231018_214939](https://github.com/melita-7/SALUS-aplic.movilesISPC-2023-c2/assets/107162868/bc694e47-ed56-400b-ab58-b45eaf743eaa)
 
-# Avance en TK36 https://github.com/melita-7/SALUS-aplic.movilesISPC-2023-c2/issues/65 aplicando tecnica de capas en la estructura del proyecto, se deja video con lagunas indicaciones sobre esto.
+# Avance en TK36 https://github.com/melita-7/SALUS-aplic.movilesISPC-2023-c2/issues/65 aplicando tecnica de capas en la estructura del proyecto, se deja video con lagunas indicaciones sobre esto ([JEOrellano](https://github.com/JEOrellano)).
+
+![image](https://github.com/melita-7/SALUS-aplic.movilesISPC-2023-c2/assets/95329694/5d0638a5-f4dd-4137-b307-60988d876220)
+
 
 [https://youtu.be/xGjQNv0yLj4?si=nxhYhg_RTGUjQAYd](https://youtu.be/xGjQNv0yLj4?si=nxhYhg_RTGUjQAYd)
