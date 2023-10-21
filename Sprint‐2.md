@@ -36,3 +36,10 @@ En esta daily se asignaron algunas tareas pendientes y las que faltaron asignar 
 ![image](https://github.com/melita-7/SALUS-aplic.movilesISPC-2023-c2/assets/93283777/3fa17cac-e114-448b-9ae3-238f1a11f924)
 
 Se deja link Figma  https://www.figma.com/file/EtFfNP1Q68CSLixRtRCJis/Salus-%2B?type=design&node-id=0-1&mode=design&t=Y95qfSmodeulmfae-0
+
+
+# DAILY 2 - 18/10/23
+### El dia de la fecha se realizo una reunion con el equipo para organizar el acuerdo de generar la conexion a la base de datos y crear el CRUD.
+### Terminar la navegabilidad a los que les falto.
+### Con el equipo se decidio aplicar el modelo en capas para el CRUD.
+![20231018_214939](https://github.com/melita-7/SALUS-aplic.movilesISPC-2023-c2/assets/107162868/bc694e47-ed56-400b-ab58-b45eaf743eaa)
