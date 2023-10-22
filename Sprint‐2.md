@@ -49,3 +49,6 @@ Se deja link Figma  https://www.figma.com/file/EtFfNP1Q68CSLixRtRCJis/Salus-%2B?
 * ([JEOrellano](https://github.com/JEOrellano)).
 * ![image](https://github.com/melita-7/SALUS-aplic.movilesISPC-2023-c2/assets/95329694/5d0638a5-f4dd-4137-b307-60988d876220)
 * [https://youtu.be/xGjQNv0yLj4?si=nxhYhg_RTGUjQAYd](https://youtu.be/xGjQNv0yLj4?si=nxhYhg_RTGUjQAYd)
+* [#TK36 Terminada con exito](https://github.com/melita-7/SALUS-aplic.movilesISPC-2023-c2/issues/65)
+* ![2023-10-22-13-17-37_1](https://github.com/melita-7/SALUS-aplic.movilesISPC-2023-c2/assets/95329694/e040bd98-6709-4c01-87f5-b767656d0d52)
+
