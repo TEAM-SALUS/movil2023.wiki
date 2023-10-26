@@ -68,8 +68,7 @@ El día 27/09/23 se realizó una reunión con los miembros del grupo para observ
 ## TK19 Modelo relacional para documentar las tablas en la DB - TK25 TK25 Activity Profesionales
 
 * TK19 https://drive.google.com/file/d/10n5hlUZPeInSc9wtpqLVYNno9a2AD2Rb/view?usp=sharing
-* ![image](https://github.com/melita-7/SALUS-aplic.movilesISPC-2023-c2/assets/95329694/9582c56b-e330-49b6-a7fc-393d7952b7f5)
-
+![Modelo Relacional SALUS+](https://github.com/melita-7/SALUS-aplic.movilesISPC-2023-c2/assets/95329694/0f1380e0-1908-43df-81ca-bbf3c62128fb)
 
 * TK25
 1. Video parte I Sugerencia hasta solucionar lo de SDK para que levante la versión del proyecto
