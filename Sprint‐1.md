@@ -46,9 +46,7 @@ Hay que tener en cuenta que los usuarios secretaria solamente podrán ser autori
 ![image](https://github.com/melita-7/SALUS-aplic.movilesISPC-2023-c2/assets/106833817/687be21e-2626-41ba-b892-a346dd17007f)
 
 * #TK19 Modelo relacional para documentar las tablas en la DB. JEOrellano https://drive.google.com/file/d/10n5hlUZPeInSc9wtpqLVYNno9a2AD2Rb/view?usp=sharing
-
-![Modelo Relacional SALUS+](https://github.com/melita-7/SALUS-aplic.movilesISPC-2023-c2/assets/95329694/840b8c8a-f464-4ad9-9a5f-d45d25eb424b)
-
+![Modelo Relacional SALUS+](https://github.com/melita-7/SALUS-aplic.movilesISPC-2023-c2/assets/95329694/a7af589b-770f-4cd8-b854-b8f3d659a88b)
 
 # Script SQL de la Base de Datos: **SALUS+**
 
@@ -88,8 +86,7 @@ https://youtu.be/_yqlBFbBgH4
 ![image](https://github.com/melita-7/SALUS-aplic.movilesISPC-2023-c2/assets/95329694/0fccba67-8984-432d-bfba-a4c998069c61)
 
 * revisión de devolución de catedra sobre el DER y equilibro corrección con Modelo relacional
-1. DER https://drive.google.com/file/d/1Yf3tGmtaZ3enE4xXPZ2tt9gEw7mK3vEj/view?usp=sharing
-![image](https://github.com/melita-7/SALUS-aplic.movilesISPC-2023-c2/assets/95329694/a0eb02d8-3866-499d-979d-803ed46f7f69)
+1. DER Martin y Odel https://drive.google.com/file/d/1Yf3tGmtaZ3enE4xXPZ2tt9gEw7mK3vEj/view?usp=sharing
+![DER](https://github.com/melita-7/SALUS-aplic.movilesISPC-2023-c2/assets/95329694/7793d72e-785e-4579-a0fa-54a493de3033)
 2. Modelo Relacional https://drive.google.com/file/d/10n5hlUZPeInSc9wtpqLVYNno9a2AD2Rb/view?usp=sharing
-![image](https://github.com/melita-7/SALUS-aplic.movilesISPC-2023-c2/assets/95329694/ebcf0861-09a9-4cfb-a844-7558852d0025)
-
+![Modelo Relacional SALUS+](https://github.com/melita-7/SALUS-aplic.movilesISPC-2023-c2/assets/95329694/a51fd509-3df8-491e-b1b2-054b13c965c6)
