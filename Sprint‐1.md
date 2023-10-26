@@ -7,7 +7,7 @@
 ![image](https://github.com/melita-7/SALUS-aplic.movilesISPC-2023-c2/assets/93283777/5f07c998-bbb6-45f2-ab2c-3a9db722d505)
 
 * #TK18 Crear DER JEOrellano https://drive.google.com/file/d/1Yf3tGmtaZ3enE4xXPZ2tt9gEw7mK3vEj/view?usp=sharing
-![image](https://github.com/melita-7/SALUS-aplic.movilesISPC-2023-c2/assets/95329694/0b5eb6c8-a75e-42f9-ab86-02e020f8dc62)
+![DER_Martin_Odel](https://github.com/melita-7/SALUS-aplic.movilesISPC-2023-c2/assets/95329694/34936dc3-37fd-47a9-9df9-dd41dea280fb)
 
 #40 Casos de Uso 
 
