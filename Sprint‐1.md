@@ -7,7 +7,7 @@
 ![image](https://github.com/melita-7/SALUS-aplic.movilesISPC-2023-c2/assets/93283777/5f07c998-bbb6-45f2-ab2c-3a9db722d505)
 
 * #TK18 Crear DER JEOrellano https://drive.google.com/file/d/1Yf3tGmtaZ3enE4xXPZ2tt9gEw7mK3vEj/view?usp=sharing
-![DER_Martin_Odel](https://github.com/melita-7/SALUS-aplic.movilesISPC-2023-c2/assets/95329694/34936dc3-37fd-47a9-9df9-dd41dea280fb)
+![DER_Martin_Odelpng](https://github.com/melita-7/SALUS-aplic.movilesISPC-2023-c2/assets/95329694/c6c7285c-80f6-4621-ab7e-e83b392b97b5)
 
 #40 Casos de Uso 
 
@@ -46,7 +46,7 @@ Hay que tener en cuenta que los usuarios secretaria solamente podrán ser autori
 ![image](https://github.com/melita-7/SALUS-aplic.movilesISPC-2023-c2/assets/106833817/687be21e-2626-41ba-b892-a346dd17007f)
 
 * #TK19 Modelo relacional para documentar las tablas en la DB. JEOrellano https://drive.google.com/file/d/10n5hlUZPeInSc9wtpqLVYNno9a2AD2Rb/view?usp=sharing
-![Modelo Relacional SALUS+](https://github.com/melita-7/SALUS-aplic.movilesISPC-2023-c2/assets/95329694/a7af589b-770f-4cd8-b854-b8f3d659a88b)
+![Modelo Relacional SALUS+](https://github.com/melita-7/SALUS-aplic.movilesISPC-2023-c2/assets/95329694/73e7e2dc-7be3-47ec-8240-ba057002ea13)
 
 # Script SQL de la Base de Datos: **SALUS+**
 
@@ -68,7 +68,7 @@ El día 27/09/23 se realizó una reunión con los miembros del grupo para observ
 ## TK19 Modelo relacional para documentar las tablas en la DB - TK25 TK25 Activity Profesionales
 
 * TK19 https://drive.google.com/file/d/10n5hlUZPeInSc9wtpqLVYNno9a2AD2Rb/view?usp=sharing
-![Modelo Relacional SALUS+](https://github.com/melita-7/SALUS-aplic.movilesISPC-2023-c2/assets/95329694/0f1380e0-1908-43df-81ca-bbf3c62128fb)
+![Modelo Relacional SALUS+](https://github.com/melita-7/SALUS-aplic.movilesISPC-2023-c2/assets/95329694/699c0e49-e375-444e-b981-f15cb3f1c584)
 
 * TK25
 1. Video parte I Sugerencia hasta solucionar lo de SDK para que levante la versión del proyecto
@@ -86,6 +86,6 @@ https://youtu.be/_yqlBFbBgH4
 
 * revisión de devolución de catedra sobre el DER y equilibro corrección con Modelo relacional
 1. DER Martin y Odel https://drive.google.com/file/d/1Yf3tGmtaZ3enE4xXPZ2tt9gEw7mK3vEj/view?usp=sharing
-![DER](https://github.com/melita-7/SALUS-aplic.movilesISPC-2023-c2/assets/95329694/7793d72e-785e-4579-a0fa-54a493de3033)
+![DER_Martin_Odelpng](https://github.com/melita-7/SALUS-aplic.movilesISPC-2023-c2/assets/95329694/d969c318-12a0-443c-82b8-2b971f353be8)
 2. Modelo Relacional https://drive.google.com/file/d/10n5hlUZPeInSc9wtpqLVYNno9a2AD2Rb/view?usp=sharing
-![Modelo Relacional SALUS+](https://github.com/melita-7/SALUS-aplic.movilesISPC-2023-c2/assets/95329694/a51fd509-3df8-491e-b1b2-054b13c965c6)
+![Modelo Relacional SALUS+](https://github.com/melita-7/SALUS-aplic.movilesISPC-2023-c2/assets/95329694/1163a689-fc37-4c7d-b9ff-469d3dd2d456)
