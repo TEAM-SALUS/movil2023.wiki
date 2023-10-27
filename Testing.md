@@ -6,4 +6,5 @@ https://docs.google.com/document/d/e/2PACX-1vT57N8IzFlQZhN3U7LaEDTABaUtsBqSGqURc
 
 # CASO DE PRUEBAS
 ## Se ejecutan las acciones para verificar funcionalidad particular de la aplicación WWW.SAUCEDEMO.COM
+https://drive.google.com/drive/folders/1JNGPFryK-1lYf8a2hZ2YCeEUUTC2Kg2w?usp=sharing
 
