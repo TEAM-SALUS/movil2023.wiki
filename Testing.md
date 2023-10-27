@@ -1,4 +1,4 @@
-# TESTING: 
+# TESTING 
 Planificar 3 casos de prueba para la app a desarrollar en el proyecto, de acuerdo a lo sugerido en el enlace al siguiente doc. Dejar registro dentro de una nueva pagina de la WIKI, denominada testing (Uds deciden si lo hacen sobre el mismo archivo md o linkean un google docs, sheet)
 
 Documento con los casos de prueba
