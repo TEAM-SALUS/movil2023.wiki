@@ -7,3 +7,6 @@ https://docs.google.com/document/d/e/2PACX-1vT57N8IzFlQZhN3U7LaEDTABaUtsBqSGqURc
 ## Se ejecutan las acciones para verificar funcionalidad particular de la aplicación WWW.SAUCEDEMO.COM
 https://drive.google.com/drive/folders/1JNGPFryK-1lYf8a2hZ2YCeEUUTC2Kg2w?usp=sharing
 
+# VIDEO ACCESIBILIDAD
+https://drive.google.com/file/d/1SHjW3zHy0eYGXOm9YQ6zrSc-fyHVX39Y/view?usp=drive_link
+
